@@ -26,6 +26,9 @@
 | 18 | *Optional:* outdoor / sidewalk café permit | City of Boca Raton | If using sidewalk seating | Landlord's area may be private property |
 | 19 | *Optional:* beer & wine license (2COP) | DBPR Division of Alcoholic Beverages & Tobacco | If serving alcohol | Adds zoning distance rules, insurance (liquor liability) and training |
 | 20 | *Optional:* roasting on site | City zoning + air permit questions | If roasting | Roasters produce smoke and odor; check zoning and afterburner needs |
+| 21 | *If hiring under-18s:* child labor compliance | Florida law (ch. 450, F.S.) + federal FLSA | At hire | Hours limits by age, required breaks, and banned equipment for minors. See [07-staffing.md](07-staffing.md) |
+| 22 | *If hosting events:* special event, noise and occupancy rules | City of Boca Raton (noise ordinance, special events) + Fire Marshal | Before the first event | DJ sets, open mics or anything that changes occupancy, uses amplified sound outdoors, or runs late. Also check the lease for hours and noise clauses |
+| 23 | *If staying open late:* hours and zoning | City zoning + landlord | Before signing the lease | Confirm the site and lease allow late operating hours (some plazas and mixed-use buildings restrict them) |
 
 ## Retail-only alternative
 
@@ -45,4 +48,5 @@ A shop selling **only prepackaged** food falls under the **Florida Department of
 - [UF/IFAS — FS435 (Florida food business regulation)](https://edis.ifas.ufl.edu/fs435)
 - [Delray Beach — Business resources (nearby city reference)](https://www.delraybeachfl.gov/government/city-departments/neighborhood-community-services/business-tax-receipts/business-resources)
 - [Florida DOR TIP 25A01-15 — Palm Beach County sales tax (PDF)](https://www.floridarevenue.com/taxes/tips/Documents/TIP_25A01-15.pdf)
+- [Florida Senate — CS/HB 49 (2024), Employment of Minors](https://flsenate.gov/Session/Bill/2024/49)
 - City of Boca Raton Development Services and Business Tax pages (confirm directly; the search did not return an official city page for these steps)

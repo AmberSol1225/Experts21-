@@ -13,9 +13,9 @@ Assumes a **1,200–1,500 sq ft** café with ~30–40 seats, an espresso-forward
 | Buildout / construction | $40,000 | $80,000 | $350,000 | Plumbing for espresso, floor sinks, grease interceptor, electrical, HVAC; shell buildouts can exceed $200/sq ft (verify with GC bids) |
 | Espresso machine (2–3 group) | $12,000 | $20,000 | $35,000 | Mid-range $10–18K, premium $20–35K |
 | Grinders (espresso ×2, batch ×1) | $4,000 | $7,000 | $12,000 | |
-| Other equipment: brewers, refrigeration, ice machine, water filtration, dishwasher, blenders, pastry case | $24,000 | $43,000 | $53,000 | Water filtration alone $1.5–10K; Florida water is hard, so treat it as mandatory |
-| Furniture, fixtures, décor, signage | $15,000 | $30,000 | $50,000 | Exterior signs need a separate permit |
-| POS, Wi-Fi, music, security, online ordering | $3,000 | $6,000 | $10,000 | Toast, Square, etc. |
+| Other equipment: brewers, refrigeration, ice machine, water filtration, dishwasher, blenders, pastry case | $24,000 | $43,000 | $53,000 | Water filtration alone $1.5–10K; Florida water is hard, so treat it as mandatory. A young, iced-heavy menu needs a **larger ice machine** (or two), cold-brew/nitro taps, extra under-counter refrigeration for milks and syrups, and matcha whisking stations |
+| Furniture, fixtures, décor, signage | $15,000 | $30,000 | $50,000 | Exterior signs need a separate permit. For a young audience, budget for a **photo-worthy design moment** (a mural, neon or signature wall), outlets at most seats, and lighting that works for phone video |
+| POS, Wi-Fi, music, security, online ordering | $3,000 | $6,000 | $10,000 | Toast, Square, etc. Business-grade Wi-Fi sized for many laptops; an order-ahead pickup shelf; a small sound system for events |
 | Permits, licenses, impact and utility fees | $5,000 | $8,000 | $15,000 | See [06](06-permits-and-licenses.md); impact fees apply mostly to a change of use |
 | Initial inventory (coffee, milk, cups, pastries) | $8,000 | $10,000 | $15,000 | |
 | Pre-opening payroll and training (2–4 weeks) | $10,000 | $15,000 | $25,000 | |
@@ -37,7 +37,7 @@ Assumes a **1,200–1,500 sq ft** café with ~30–40 seats, an espresso-forward
 1. **Take over a second-generation café or restaurant space.** This is the single biggest lever (tens to hundreds of thousands).
 2. **Negotiate tenant-improvement (TI) allowance and free rent** (2–6 months is common in new developments; verify with a broker).
 3. **Lease or finance equipment.** Some roasters offer espresso-equipment programs in exchange for a bean contract.
-4. **Start smaller:** a kiosk, a cart at a green market, or a pop-up to build a brand before signing a full lease.
+4. **Start smaller:** a kiosk, a cart at a green market, campus or event pop-ups (FAU and Lynn events, run clubs), or a coffee truck to build a following on social media before signing a full lease. This is a cheap way to test the Gen Z menu and prices.
 5. **SBA 7(a) or 504 loans** for equipment and buildout; work with a local SBA lender and the FAU Small Business Development Center (FSBDC).
 
 ## Sources

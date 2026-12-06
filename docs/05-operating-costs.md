@@ -54,6 +54,29 @@
 
 Revenue = tx/day × ticket × 30.4 days. Before income tax; owner salary is inside fixed costs.
 
+## Younger-audience adjustments to the model
+
+The base model above is general. A shop aimed at 18–34s changes three inputs:
+
+**1. Lower average ticket.** Students buy more drink-only orders. Use **$7.75** as the young-skew base ticket (vs. $8.50). Break-even at base hours becomes $56,900 ÷ 30.4 ÷ $7.75 ≈ **~242 transactions/day**. Customized iced drinks (add-on shots, cold foam, flavors at $0.75–$1.25 each) are the main lever to pull the ticket back up. Track the modifier attach rate.
+
+**2. Longer hours.** Extending close from 5 pm to 10 pm adds ~35 open hours/week.
+
+| Extra cost of evening hours (5–10 pm, daily) | Monthly |
+|---|---:|
+| Labor: 2 staff × 35 hrs/wk × 4.33 × ~$20/hr loaded | ~$6,060 |
+| Utilities and supplies | ~$500 |
+| **Total** | **~$6,560** |
+
+Evening hours pay for themselves at $6,560 ÷ 0.67 ≈ $9,800/month of sales ≈ **~42 extra transactions/day (~8–9 per hour)** at $7.75. Test with late hours **Sun–Thu during the semester and finals weeks** first, then extend based on POS data. Events (ticketed or minimum-spend) can carry slow nights.
+
+**3. Discounts and promotions.** A 10% student discount cuts contribution per transaction from 67% to 57% of the full price, so it pays back only if it brings **~18% more student transactions**. Prefer targeted perks (a free add-on, a stamp-card bonus, finals-week deals, summer "student pass") over a permanent flat discount.
+
+**4. Menu cost watch-outs.**
+- **Matcha:** café costs for Japanese matcha roughly doubled in 2025 with a 15% tariff on top. Price matcha drinks separately from espresso drinks, get quotes from 2–3 suppliers (Japanese and alternative origins) and review the price monthly.
+- **Cold drinks** use more cups, lids, straws and ice, which raises packaging cost per drink. Plan on packaging at ~4–6% of sales (a planning assumption; confirm with supplier quotes) and offer a reusable-cup perk.
+- **Energy and refresher drinks** (house syrups plus caffeine source) usually carry high margins; cost each recipe before launch.
+
 ## Takeaways for the finance agent
 
 1. **Volume is the swing factor.** Each 10 transactions/day adds about $1,730/month of contribution at $8.50.
@@ -77,6 +100,8 @@ Revenue = tx/day × ticket × 30.4 days. Before income tax; owner salary is insi
 - [Restaurant365 — Understanding coffee shop profit margins](https://www.restaurant365.com/blog/understanding-coffee-shop-profit-margins/)
 - [CityFeet — Boca Raton retail space for lease](https://cityfeet.com/cont/boca-raton-fl/retail-space-for-lease)
 - [Alkeme — Restaurant insurance in Florida](https://alkemeins.com/blog/restaurant-insurance-in-florida)
+- [NBC News — Matcha shortage and higher prices](https://www.nbcnews.com/business/consumer/matcha-shortage-higher-prices-tariffs-rcna223111)
+- [Fortune — Matcha's enormous price increase and tariffs](https://fortune.com/2025/09/16/matcha-enormous-price-increase-tariffs/)
 - [Nasdaq — Coffee prices sharply lower as Brazil food tariffs removed](https://www.nasdaq.com/articles/coffee-prices-sharply-lower-president-trump-removes-brazils-food-tariffs)
 - [ING — Brazil crop recovery to push coffee prices lower](https://think.ing.com/articles/brazil-crop-recovery-to-push-coffee-prices-lower/)
 - [Fisher Phillips — Florida's minimum wage is rising Sept 30](https://www.fisherphillips.com/print/v2/content/51276/floridas-minimum-wage-is-rising-sept-30.pdf)
