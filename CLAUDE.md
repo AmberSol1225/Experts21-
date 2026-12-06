@@ -11,6 +11,7 @@ This project is a team of Claude Code expert agents. The team advises a consulta
 | The whole session to run as the orchestrator | `claude --agent expert-orchestrator` |
 | A new or better agent or skill | `/improve-team <request>` (runs `team-architect`) |
 | A check that the team files are consistent | `python3 scripts/validate_team.py` |
+| Nathan (business-attorney) from a Node.js script, outside Claude Code | `cd sdk && node ask-nathan.mjs "<question>"` (see `sdk/README.md`) |
 
 Example prompts: `docs/how-to-talk-to-your-experts.md`. Each agent has a first name, a voice and a model ("brain": opus, sonnet or haiku), listed in `docs/agent-brains.md`.
 
