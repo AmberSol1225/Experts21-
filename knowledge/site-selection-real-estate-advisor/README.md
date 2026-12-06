@@ -21,3 +21,4 @@ Passwords, API keys, bank or card numbers, Social Security numbers, or other sen
 ## Document log
 | Date added | File | What it is | Source |
 |---|---|---|---|
+| 2026-12-06 | `2026-12-06-SAMPLE-landlord-loi-glades-rd-cafe.md` | **Sample (fictional)** landlord LOI for a 1,300 sq ft second-generation café on the Glades Rd corridor, for practice reviews | Written by Claude for testing; not a real offer |
