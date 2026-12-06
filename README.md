@@ -4,4 +4,4 @@ Research and a Claude Code expert-agent team for opening a specialty coffee shop
 
 - Research: [docs/README.md](docs/README.md)
 - Expert roster and skills matrix: [docs/expert-roster.md](docs/expert-roster.md)
-- How to use the agent team: [CLAUDE.md](CLAUDE.md). The quickest start is `/ask-experts <question>` in Claude Code.
+- How to use the agent team: [CLAUDE.md](CLAUDE.md) and example prompts in [docs/how-to-talk-to-your-experts.md](docs/how-to-talk-to-your-experts.md). The quickest start is `/ask-experts <question>` in Claude Code.

@@ -12,6 +12,8 @@ This project is a team of Claude Code expert agents. The team advises a consulta
 | A new or better agent or skill | `/improve-team <request>` (runs `team-architect`) |
 | A check that the team files are consistent | `python3 scripts/validate_team.py` |
 
+Example prompts: `docs/how-to-talk-to-your-experts.md`.
+
 **Run the orchestrator in the foreground.** A background subagent loses the Agent tool, so it can't call the experts. `/ask-experts` and `claude --agent expert-orchestrator` handle this automatically. When delegating by name, wait for its result. In interactive sessions, setting `CLAUDE_CODE_FORK_SUBAGENT=0` lets Claude wait for subagents.
 
 The orchestrator picks the fewest experts that cover the question, runs them in parallel, runs a second round when answers depend on each other or conflict, and returns one answer: bottom line, recommendation, numbers, trade-offs, risks, next steps, experts consulted and sources. Deliverables are saved to `docs/deliverables/`.

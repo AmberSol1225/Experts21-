@@ -43,7 +43,7 @@ Change these in one place (here), then re-run the numbers in files 4 and 5.
 
 ## Expert agents
 
-The full roster of 23 expert agents, their one-line job descriptions and the 35 skills they share are in [expert-roster.md](expert-roster.md). The table below is the short version.
+The full roster of expert agents, their one-line job descriptions and the skills they share are in [expert-roster.md](expert-roster.md). For example prompts, see [how-to-talk-to-your-experts.md](how-to-talk-to-your-experts.md). The table below is the short version.
 
 ## Suggested expert-agent roles (mapping to this research)
 
