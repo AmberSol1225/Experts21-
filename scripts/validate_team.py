@@ -18,6 +18,9 @@ AGENTS_DIR = os.path.join(ROOT, ".claude", "agents")
 SKILLS_DIR = os.path.join(ROOT, ".claude", "skills")
 ROSTER = os.path.join(ROOT, "docs", "expert-roster.md")
 CLAUDE_MD = os.path.join(ROOT, "CLAUDE.md")
+BRAINS = os.path.join(ROOT, "docs", "agent-brains.md")
+KNOWLEDGE = os.path.join(ROOT, "knowledge")
+MODELS = {"opus", "sonnet", "haiku", "fable", "inherit"}
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 COORDINATORS = {"expert-orchestrator", "team-architect"}  # only these may spawn agents
 KNOWN_AGENT_FIELDS = {"name", "description", "tools", "disallowedTools", "model", "permissionMode",
@@ -95,6 +98,7 @@ else:
 
 # ---------- agents ----------
 agents = {}
+models = {}
 if not os.path.isdir(AGENTS_DIR):
     err(".claude/agents/ is missing")
 else:
@@ -142,6 +146,18 @@ else:
             err(f"{rel(path)}: expert agents must not use the Agent tool (add disallowedTools: Agent)")
         if not body.strip():
             err(f"{rel(path)}: empty system prompt")
+        model = str(meta.get("model") or "")
+        if not model:
+            err(f"{rel(path)}: model is required (opus, sonnet or haiku; see docs/agent-brains.md)")
+        elif model not in MODELS and not model.startswith("claude-"):
+            err(f"{rel(path)}: unknown model '{model}'")
+        if not os.path.isfile(os.path.join(KNOWLEDGE, str(name), "README.md")):
+            err(f"knowledge/{name}/README.md is missing")
+        if f"knowledge/{name}/" not in body:
+            err(f"{rel(path)}: system prompt must tell the agent to read knowledge/{name}/ first")
+        if "Your personality" not in body:
+            err(f"{rel(path)}: system prompt needs a 'Your personality' section")
+        models[name] = model
         agents[name] = agent_skills
 
 n = len(agents)
@@ -180,6 +196,30 @@ if os.path.isfile(CLAUDE_MD):
             err(f"CLAUDE.md: agent '{a}' is not listed")
 else:
     err("CLAUDE.md is missing")
+
+# ---------- brains and personas ----------
+if os.path.isfile(BRAINS):
+    first_names = {}
+    for line in open(BRAINS, encoding="utf-8"):
+        m = re.match(r"^\| \*\*([^*]+)\*\* \| `([a-z0-9-]+)` \| \*\*([a-z0-9-]+)\*\* \|", line)
+        if m:
+            first, agent, model = m.groups()
+            if first in first_names:
+                err(f"docs/agent-brains.md: first name '{first}' used by both {first_names[first]} and {agent}")
+            first_names[first] = agent
+            if agent not in agents:
+                err(f"docs/agent-brains.md: '{agent}' has no agent file")
+            elif models.get(agent) != model:
+                err(f"docs/agent-brains.md: {agent} listed as {model} but its file says {models.get(agent)}")
+    for a in agents:
+        if a not in first_names.values():
+            err(f"docs/agent-brains.md: agent '{a}' has no row")
+else:
+    err("docs/agent-brains.md is missing")
+if os.path.isdir(KNOWLEDGE):
+    for d in sorted(os.listdir(KNOWLEDGE)):
+        if os.path.isdir(os.path.join(KNOWLEDGE, d)) and d not in agents:
+            warn(f"knowledge/{d}/ has no matching agent")
 
 # ---------- roster consistency ----------
 if os.path.isfile(ROSTER):

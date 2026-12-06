@@ -122,6 +122,18 @@ Run a full-team review of our current plan: every expert, one round in parallel,
 
 ---
 
+## Give your experts your documents
+
+Each agent reads its own folder, `knowledge/<agent-name>/`, before answering. Drop in your quotes, leases, data exports and meeting notes, then ask the question. For example, save a landlord's LOI as `knowledge/site-selection-real-estate-advisor/2027-01-15-loi-glades-rd.pdf` and the same file to `knowledge/business-attorney/`, then:
+
+```text
+/ask-experts Review the Glades Rd LOI in the knowledge folders. Should we sign it, and what should we counter?
+```
+
+Every expert's answer starts with **Knowledge checked**, which lists the files it read. Agents introduce themselves by first name (Theo the orchestrator, Eleanor the financial modeler, Nathan the attorney, and so on). See [agent-brains.md](agent-brains.md) for every name, voice and model.
+
+---
+
 ## Changing the team
 
 To add an expert, sharpen one, or create a new skill:

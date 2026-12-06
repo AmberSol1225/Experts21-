@@ -12,7 +12,9 @@ This project is a team of Claude Code expert agents. The team advises a consulta
 | A new or better agent or skill | `/improve-team <request>` (runs `team-architect`) |
 | A check that the team files are consistent | `python3 scripts/validate_team.py` |
 
-Example prompts: `docs/how-to-talk-to-your-experts.md`.
+Example prompts: `docs/how-to-talk-to-your-experts.md`. Each agent has a first name, a voice and a model ("brain": opus, sonnet or haiku), listed in `docs/agent-brains.md`.
+
+**Knowledge folders:** every agent reads `knowledge/<agent-name>/` before answering. Put your own documents there (quotes, leases, data, notes); each folder's README says what belongs in it.
 
 **Run the orchestrator in the foreground.** A background subagent loses the Agent tool, so it can't call the experts. `/ask-experts` and `claude --agent expert-orchestrator` handle this automatically. When delegating by name, wait for its result. In interactive sessions, setting `CLAUDE_CODE_FORK_SUBAGENT=0` lets Claude wait for subagents.
 
@@ -35,11 +37,11 @@ The orchestrator picks the fewest experts that cover the question, runs them in 
 Skills live in `.claude/skills/<name>/SKILL.md` (37 shared expert skills plus the `ask-experts` and `improve-team` workflows). Each agent preloads the skills listed in its `skills:` frontmatter, and the "Used by" column in `docs/expert-roster.md` shows which agents share each skill.
 
 ## Conventions for every agent
-- Read `docs/README.md` first. Its working assumptions (audience 18–34, 1,200–1,500 sq ft, $7.75 young-skew ticket, base hours 7–17 with late-hour tests) apply unless a brief says otherwise.
+- Read your `knowledge/<agent-name>/` folder first, then `docs/README.md`. The working assumptions in `docs/README.md` (audience 18–34, 1,200–1,500 sq ft, $7.75 young-skew ticket, base hours 7–17 with late-hour tests) apply unless a brief says otherwise.
 - Cite sources for every external fact, mark unconfirmed figures **(verify)**, and never invent numbers or sources.
 - Legal, tax, insurance and lending output is planning-level guidance only; a licensed professional confirms it.
 - Only `expert-orchestrator` and `team-architect` spawn other agents. Experts name hand-offs instead.
 - Edit `docs/` only when asked, and keep each file's Sources section.
 
 ## Changing the team
-Use `team-architect` (or `/improve-team`). It follows `.claude/skills/agent-skill-authoring/SKILL.md`, updates the roster, the `expert-routing` directory and this file, and runs `python3 scripts/validate_team.py` until it passes. Keep the team at 10–50 agents.
+Use `team-architect` (or `/improve-team`). It follows `.claude/skills/agent-skill-authoring/SKILL.md`, gives every new agent a knowledge folder, a model and a persona, updates the roster, `docs/agent-brains.md`, the `expert-routing` directory and this file, and runs `python3 scripts/validate_team.py` until it passes. Keep the team at 10–50 agents.

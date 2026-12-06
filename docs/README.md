@@ -43,7 +43,7 @@ Change these in one place (here), then re-run the numbers in files 4 and 5.
 
 ## Expert agents
 
-The full roster of expert agents, their one-line job descriptions and the skills they share are in [expert-roster.md](expert-roster.md). For example prompts, see [how-to-talk-to-your-experts.md](how-to-talk-to-your-experts.md). The table below is the short version.
+The full roster of expert agents, their one-line job descriptions and the skills they share are in [expert-roster.md](expert-roster.md). For example prompts, see [how-to-talk-to-your-experts.md](how-to-talk-to-your-experts.md); for each agent's model, name and personality, see [agent-brains.md](agent-brains.md). Your own documents for each agent go in [`knowledge/`](../knowledge/README.md). The table below is the short version.
 
 ## Suggested expert-agent roles (mapping to this research)
 
