@@ -1,0 +1,28 @@
+# Netlify builds the web app in web/ with no extra settings in the Netlify UI.
+# The only thing to add in Netlify is the ANTHROPIC_API_KEY environment variable
+# (Site configuration > Environment variables). See web/README.md.
+
+[build]
+  base = "web"                      # npm install and the build run in web/
+  command = "npm run build"         # reads .claude/agents, skills, knowledge/ and docs/, then builds React
+  publish = "dist"                  # relative to base: web/dist
+  functions = "netlify/functions"   # relative to base: web/netlify/functions (/api/chat)
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Single-page app: any unknown path serves the React app.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
