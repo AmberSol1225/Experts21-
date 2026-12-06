@@ -41,6 +41,10 @@ Research compiled **December 6, 2026** (updated the same day for a **younger, 18
 
 Change these in one place (here), then re-run the numbers in files 4 and 5.
 
+## Expert agents
+
+The full roster of 23 expert agents, their one-line job descriptions and the 35 skills they share are in [expert-roster.md](expert-roster.md). The table below is the short version.
+
 ## Suggested expert-agent roles (mapping to this research)
 
 | Agent | Primary docs | First deliverable |
